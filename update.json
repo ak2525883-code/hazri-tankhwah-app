@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "3.1",
+  "versionCode": 7,
+  "versionName": "4.0",
   "apkFileName": "hazri-tankhwah.apk.b64",
-  "sha256": "93aa4eb9a7fe161760c6c2fad797182db123194f11b277cd7ad3c1f6806d7d49",
-  "notesUr": "اس شکل میں ایپ کے اندر سے نئی شکل لانے کی سہولت شامل ہے۔ آئندہ نئی شکل ترتیب والے حصے سے ہی آ جائے گی۔",
-  "notesEn": "Adds in-app updates. Future versions can be downloaded and installed from Settings."
+  "sha256": "87a7e34311bcd0aac7c5cb325ff08283ef3887804d312e77c8b9abffdb451428",
+  "notesUr": "نیا پیشہ ورانہ انداز، جیب اور کھاتے، سمجھدار خلاصہ، اپنی خرچ کی قسمیں، زکوٰۃ کا حساب، مہینے کی رپورٹ فائل میں، موبائل کی پہلی سکرین کا کارڈ، بندش والا بیک اپ اور کئی کام یا کمپنیاں۔",
+  "notesEn": "New professional look, wallets and accounts, smart insights, your own expense categories, zakat calculator, monthly report as a file, home-screen card, locked backup, and multiple jobs or companies."
 }
