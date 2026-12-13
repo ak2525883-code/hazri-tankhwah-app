@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "4.0",
+  "versionCode": 8,
+  "versionName": "4.1",
   "apkFileName": "hazri-tankhwah.apk.b64",
-  "sha256": "87a7e34311bcd0aac7c5cb325ff08283ef3887804d312e77c8b9abffdb451428",
-  "notesUr": "نیا پیشہ ورانہ انداز، جیب اور کھاتے، سمجھدار خلاصہ، اپنی خرچ کی قسمیں، زکوٰۃ کا حساب، مہینے کی رپورٹ فائل میں، موبائل کی پہلی سکرین کا کارڈ، بندش والا بیک اپ اور کئی کام یا کمپنیاں۔",
-  "notesEn": "New professional look, wallets and accounts, smart insights, your own expense categories, zakat calculator, monthly report as a file, home-screen card, locked backup, and multiple jobs or companies."
+  "sha256": "a8f2c96535c00a46d44ae5d5b066445496df82ea0278461f9914d10d766979ce",
+  "notesUr": "محفوظ ہونے کا پیغام اب جلدی غائب ہو جائے گا۔ بینک یا کھاتہ درج کرتے وقت ساری تفصیل لکھی جا سکے گی: بینک کا نام، کھاتے کا نام، کھاتہ نمبر، شاخ، موبائل نمبر اور کارڈ کے آخری 4 ہندسے۔",
+  "notesEn": "The saved message now disappears quickly. Adding a bank or account now has all fields: bank name, account title, account number, branch, mobile number and card last 4 digits."
 }
