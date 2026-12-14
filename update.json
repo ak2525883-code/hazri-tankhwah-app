@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "4.3",
+  "versionCode": 11,
+  "versionName": "4.4",
   "apkFileName": "hazri-tankhwah.apk.b64",
-  "sha256": "0d0f806219fd793b1c28a096399cfbf79f456a0b7fbeaff0972ead9a748acc33",
-  "notesUr": "اردو آواز کی فائل اتارنے کا مسئلہ ٹھیک کر دیا گیا ہے: فائل اب پس منظر میں اترتی رہے گی، اوپر اطلاع میں فیصد نظر آئے گا، انٹرنیٹ ٹوٹے تو خود دوبارہ شروع ہو کر وہیں سے آگے بڑھے گی جہاں رکی تھی، اور ترتیبات میں حالت صاف لکھی نظر آئے گی۔ جو حصہ پہلے اتر چکا ہے وہ ضائع نہیں ہوگا۔",
-  "notesEn": "Fixed the offline Urdu voice file download: it now downloads in the background with a progress notification, retries by itself when the internet drops and continues from where it stopped, and Settings always shows the clear status. The part already downloaded is kept."
+  "sha256": "4c99f49760b865e622c60a45352507226d6788cc05cc8378be6e3ef5d9bbae3e",
+  "notesUr": "آواز والا انجن ٹھیک کر دیا گیا ہے۔ اتری ہوئی اردو فائل ویسے ہی رہے گی، دوبارہ اتارنے کی ضرورت نہیں۔ اب بغیر انٹرنیٹ بول کر حساب درج ہو سکے گا۔",
+  "notesEn": "Voice engine fixed. Your downloaded Urdu file stays as it is — no need to download it again. Offline speak-to-add should now work."
 }
