@@ -1,8 +1,8 @@
 {
-  "versionCode": 9,
-  "versionName": "4.2",
+  "versionCode": 10,
+  "versionName": "4.3",
   "apkFileName": "hazri-tankhwah.apk.b64",
-  "sha256": "82961b8bd5ac6c0ba8d275ca2790945bbd9dbf28a082b228ac563c5d340cc9ab",
-  "notesUr": "پہلے صفحے والا چھوٹا کارڈ اب ایپ کے اندر سے لگایا جا سکتا ہے، کارڈ پر حاضر کا بٹن دبانے سے حاضری وہیں لگ جائے گی اور آواز والے بٹن سے بول کر حساب درج ہوگا۔ ترتیبات میں بغیر انٹرنیٹ اردو آواز کی فائل (272 ایم بی) اتارنے کا اختیار ہے، ایک بار اترنے کے بعد بول کر خرچ، پاکستان بھیجی رقم اور ادھار درج ہو سکیں گے، محفوظ کرنے سے پہلے سب دکھایا جائے گا۔",
-  "notesEn": "The home-screen widget can now be added from inside the app; its present button marks attendance right there and its voice button opens speak-to-add. Settings offers the offline Urdu voice file (272 MB) download; once downloaded you can speak expenses, money sent to Pakistan and loans, always shown for confirmation before saving."
+  "sha256": "0d0f806219fd793b1c28a096399cfbf79f456a0b7fbeaff0972ead9a748acc33",
+  "notesUr": "اردو آواز کی فائل اتارنے کا مسئلہ ٹھیک کر دیا گیا ہے: فائل اب پس منظر میں اترتی رہے گی، اوپر اطلاع میں فیصد نظر آئے گا، انٹرنیٹ ٹوٹے تو خود دوبارہ شروع ہو کر وہیں سے آگے بڑھے گی جہاں رکی تھی، اور ترتیبات میں حالت صاف لکھی نظر آئے گی۔ جو حصہ پہلے اتر چکا ہے وہ ضائع نہیں ہوگا۔",
+  "notesEn": "Fixed the offline Urdu voice file download: it now downloads in the background with a progress notification, retries by itself when the internet drops and continues from where it stopped, and Settings always shows the clear status. The part already downloaded is kept."
 }

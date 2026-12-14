@@ -20,7 +20,7 @@ The app checks for updates from the files at the root of this repository's
   existing records are preserved.
 - `README.md` — this file.
 
-Current version: 4.2 (versionCode 9).
+Current version: 4.3 (versionCode 10).
 
 The internet is used by the app only when the user taps "Check for update"
 or "Download and install" in Settings, or turns on automatic checking
