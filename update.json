@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "4.5",
+  "versionCode": 13,
+  "versionName": "4.6",
   "apkFileName": "hazri-tankhwah.apk.b64",
-  "sha256": "608200b1cca5f1188cf49f133e8480a0fd6585cf9165db15d6141c77b916e5e0",
-  "notesUr": "آواز اب قدرتی جملے بھی سمجھتی ہے، اپنے لفظوں میں بولیں۔ اتری ہوئی اردو فائل ویسے ہی رہے گی۔",
-  "notesEn": "Voice now understands natural sentences; speak in your own words. The downloaded Urdu file stays as it is."
+  "sha256": "e286701dddf70c18dc1cbf9e3d2a8ce34a429405c4b4a24d1cdf82fe87647171",
+  "notesUr": "آواز اب اڑھائی، ساڑھے اور پونے جیسی رقمیں سمجھتی ہے، ایک جملے میں کئی چیزیں الگ الگ خرچ بن جاتی ہیں، پیچھے کی آواز کم کی گئی ہے، اور گھر والے صفحے پر بولنے اور خرچ کے بٹن آ گئے ہیں۔ اتری ہوئی اردو فائل ویسے ہی رہے گی، دوبارہ نہیں اتارنی پڑے گی۔",
+  "notesEn": "Voice now understands fractions like two and a half, several items in one sentence become separate expenses, background noise is reduced, and the home screen has speak and expense buttons. The downloaded Urdu file stays; no re-download."
 }
