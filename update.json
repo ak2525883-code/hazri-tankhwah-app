@@ -1,8 +1,8 @@
 {
-  "versionCode": 11,
-  "versionName": "4.4",
+  "versionCode": 12,
+  "versionName": "4.5",
   "apkFileName": "hazri-tankhwah.apk.b64",
-  "sha256": "4c99f49760b865e622c60a45352507226d6788cc05cc8378be6e3ef5d9bbae3e",
-  "notesUr": "آواز والا انجن ٹھیک کر دیا گیا ہے۔ اتری ہوئی اردو فائل ویسے ہی رہے گی، دوبارہ اتارنے کی ضرورت نہیں۔ اب بغیر انٹرنیٹ بول کر حساب درج ہو سکے گا۔",
-  "notesEn": "Voice engine fixed. Your downloaded Urdu file stays as it is — no need to download it again. Offline speak-to-add should now work."
+  "sha256": "608200b1cca5f1188cf49f133e8480a0fd6585cf9165db15d6141c77b916e5e0",
+  "notesUr": "آواز اب قدرتی جملے بھی سمجھتی ہے، اپنے لفظوں میں بولیں۔ اتری ہوئی اردو فائل ویسے ہی رہے گی۔",
+  "notesEn": "Voice now understands natural sentences; speak in your own words. The downloaded Urdu file stays as it is."
 }
