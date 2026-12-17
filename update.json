@@ -1,8 +1,8 @@
 {
-  "versionCode": 15,
-  "versionName": "4.8",
+  "versionCode": 16,
+  "versionName": "4.9",
   "apkFileName": "hazri-tankhwah.apk.b64",
-  "sha256": "f50e243b20b09f8d1fbc68229cdc071786df187c9d020ffaadfe690bb7931857",
-  "notesUr": "سات نئی سہولتیں: حساب کی جانچ، جیب کا ملان، پاکستان بھیجی رقم کے پہنچنے کی تصدیق، پیشگی کا تنخواہ والے مہینے سے ربط، مہینہ بند کرنا، شام کا خلاصہ، اور نقل کی صحت کی جانچ۔ آپ کا حساب، ترتیبات اور اتری ہوئی آواز والی فائلیں ویسے ہی رہیں گی۔",
-  "notesEn": "Seven new features: account health check, cash reconciliation, remittance delivery confirmation, advance linked to salary month, month lock, evening summary, and backup health check. Your records, settings and downloaded voice files stay as they are."
+  "sha256": "6ba4a87bda148445082a18cef55a76bc9d4bbf28b5c70d2c8a89cdbee5b21a97",
+  "notesUr": "تنخواہ کے دن والی خرابی ٹھیک ہو گئی ہے: اب ترتیبات کا بڑا محفوظ والا بٹن تنخواہ کا دن اور اضافی گھنٹوں کا نرخ بھی محفوظ کرتا ہے، اور تاریخ بدلتے ہی خود محفوظ ہو جاتی ہے۔ آپ کا حساب، ترتیبات اور اتری ہوئی آواز والی فائلیں ویسے ہی رہیں گی۔",
+  "notesEn": "Payday save fixed: the main Save settings button now also saves the payday and overtime rate, and changing the date saves it right away. Your records, settings and downloaded voice files stay as they are."
 }
