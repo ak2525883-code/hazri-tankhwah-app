@@ -1,8 +1,8 @@
 {
-  "versionCode": 14,
-  "versionName": "4.7",
+  "versionCode": 15,
+  "versionName": "4.8",
   "apkFileName": "hazri-tankhwah.apk.b64",
-  "sha256": "3340c4df08a6fc7434d5ed0cae7aac9d55c052d9a6039933df01b834267a4952",
-  "notesUr": "آواز اب بگڑے ہوئے الفاظ بھی سمجھتی ہے، جیسے اڑھائی ریال کی بی سی اور تی ریال کا دودھ۔ ترتیبات میں زیادہ درست والی بڑی فائل (886 ایم بی) کا اختیار بھی آ گیا ہے، مگر وہ سست ہے۔ اتری ہوئی 272 ایم بی والی فائل ویسے ہی رہے گی۔",
-  "notesEn": "Voice now understands garbled words too. Settings also offers the most accurate big file (886 MB), but it is slower. Your downloaded 272 MB file stays."
+  "sha256": "f50e243b20b09f8d1fbc68229cdc071786df187c9d020ffaadfe690bb7931857",
+  "notesUr": "سات نئی سہولتیں: حساب کی جانچ، جیب کا ملان، پاکستان بھیجی رقم کے پہنچنے کی تصدیق، پیشگی کا تنخواہ والے مہینے سے ربط، مہینہ بند کرنا، شام کا خلاصہ، اور نقل کی صحت کی جانچ۔ آپ کا حساب، ترتیبات اور اتری ہوئی آواز والی فائلیں ویسے ہی رہیں گی۔",
+  "notesEn": "Seven new features: account health check, cash reconciliation, remittance delivery confirmation, advance linked to salary month, month lock, evening summary, and backup health check. Your records, settings and downloaded voice files stay as they are."
 }
