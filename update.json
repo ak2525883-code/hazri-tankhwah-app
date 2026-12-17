@@ -1,8 +1,8 @@
 {
-  "versionCode": 17,
-  "versionName": "4.10",
+  "versionCode": 18,
+  "versionName": "4.11",
   "apkFileName": "hazri-tankhwah.apk.b64",
-  "sha256": "9da03ded59d5cb36501c2b01672492f2fc21211ff0b5b87163548f00fb170c82",
-  "notesUr": "تنخواہ کے دن میں مہینے کا آخری دن والا اختیار آ گیا ہے، ہر مہینے خود بخود اسی مہینے کا آخری دن شمار ہوگا۔ نئی شکل آئے تو گھر والے صفحے پر پیغام، ترتیبات پر سرخ نقطہ اور اطلاع نظر آئے گی، اور خودکار جانچ چالو رہے گی۔ آپ کا حساب، ترتیبات اور اتری ہوئی آواز والی فائلیں ویسے ہی رہیں گی۔",
-  "notesEn": "Payday can now be the last day of the month, adjusting automatically for 28, 30 and 31 day months. When a new version arrives you will see a banner on Home, a red dot on Settings and a notification, with automatic checking on. Your records, settings and downloaded voice files stay as they are."
+  "sha256": "f428029f5144cfc14812eb8ce9884a2a398b1ece1060a827001bbaebe78463b4",
+  "notesUr": "اب تنخواہ کے علاوہ باہر کی کمائی بھی درج ہو سکتی ہے، مثال کے طور پر کسی سعودی کے گھر کا کام، اور آپ منتخب کر سکتے ہیں کہ رقم کس کھاتے میں جائے گی۔ یہ کمائی تنخواہ اور کمپنی کے حساب سے الگ رہے گی، ریال اور روپے بھی الگ الگ رہیں گے۔ آپ کا حساب، ترتیبات اور اتری ہوئی آواز والی فائلیں ویسے ہی رہیں گی۔",
+  "notesEn": "You can now add extra income besides salary, for example work at a Saudi's house, and choose which account the money goes into. It stays separate from salary and the company balance, and SAR and PKR stay separate. Your records, settings and downloaded voice files stay as they are."
 }
