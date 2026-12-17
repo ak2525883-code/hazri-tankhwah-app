@@ -1,8 +1,8 @@
 {
-  "versionCode": 16,
-  "versionName": "4.9",
+  "versionCode": 17,
+  "versionName": "4.10",
   "apkFileName": "hazri-tankhwah.apk.b64",
-  "sha256": "6ba4a87bda148445082a18cef55a76bc9d4bbf28b5c70d2c8a89cdbee5b21a97",
-  "notesUr": "تنخواہ کے دن والی خرابی ٹھیک ہو گئی ہے: اب ترتیبات کا بڑا محفوظ والا بٹن تنخواہ کا دن اور اضافی گھنٹوں کا نرخ بھی محفوظ کرتا ہے، اور تاریخ بدلتے ہی خود محفوظ ہو جاتی ہے۔ آپ کا حساب، ترتیبات اور اتری ہوئی آواز والی فائلیں ویسے ہی رہیں گی۔",
-  "notesEn": "Payday save fixed: the main Save settings button now also saves the payday and overtime rate, and changing the date saves it right away. Your records, settings and downloaded voice files stay as they are."
+  "sha256": "9da03ded59d5cb36501c2b01672492f2fc21211ff0b5b87163548f00fb170c82",
+  "notesUr": "تنخواہ کے دن میں مہینے کا آخری دن والا اختیار آ گیا ہے، ہر مہینے خود بخود اسی مہینے کا آخری دن شمار ہوگا۔ نئی شکل آئے تو گھر والے صفحے پر پیغام، ترتیبات پر سرخ نقطہ اور اطلاع نظر آئے گی، اور خودکار جانچ چالو رہے گی۔ آپ کا حساب، ترتیبات اور اتری ہوئی آواز والی فائلیں ویسے ہی رہیں گی۔",
+  "notesEn": "Payday can now be the last day of the month, adjusting automatically for 28, 30 and 31 day months. When a new version arrives you will see a banner on Home, a red dot on Settings and a notification, with automatic checking on. Your records, settings and downloaded voice files stay as they are."
 }
