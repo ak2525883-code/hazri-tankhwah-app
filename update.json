@@ -1,8 +1,8 @@
 {
-  "versionCode": 19,
-  "versionName": "4.12",
+  "versionCode": 20,
+  "versionName": "4.13",
   "apkFileName": "hazri-tankhwah.apk.b64",
-  "sha256": "a84a1ff318cb99c1ccbc8dc0326a32fd0211304d0fa6176a4195c3d5a4d4b8bf",
-  "notesUr": "نیا: رسید پڑھیں۔ کسی بھی بینک یا بٹوے کی رسید کی تصویر لیں یا گیلری سے منتخب کریں، ایپ فون کے اندر ہی دینے والا، لینے والا، بینک یا بٹوا، رقم، شرح، فیس، تاریخ اور حوالہ نمبر پڑھ کر اپنی اپنی جگہ رکھ دے گی۔ محفوظ کرنے سے پہلے سب کچھ دیکھ اور بدل سکیں گے، کچھ خودکار طور پر محفوظ نہیں ہوگا۔ یہ سہولت بغیر انٹرنیٹ چلتی ہے۔ اس بار تازہ کاری بڑی ہے، تقریباً 18 MB، کیونکہ رسید پڑھنے کا نظام ایپ کے اندر شامل ہے۔",
-  "notesEn": "New: Scan receipt. Take a photo of any bank or wallet receipt or pick one from the gallery; the app reads the sender, receiver, bank or wallet, amount, rate, fee, date and reference number on the phone itself and puts each in its place. You can review and change everything before saving; nothing is saved automatically. It works offline. This update is larger, about 18 MB, because the receipt-reading engines are bundled inside the app."
+  "sha256": "d8903666aeeea03d59d585ff59b333a2d9d8f4c56b288fb9d70dcd7c4784c28b",
+  "notesUr": "ایپ کھلنے کی خرابی درست کر دی گئی ہے۔ رسید پڑھنا بھی اسی میں ہے۔",
+  "notesEn": "Fixed the app not opening after the last update. Receipt scanning is included."
 }
