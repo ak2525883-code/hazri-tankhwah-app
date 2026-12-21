@@ -1,8 +1,8 @@
 {
-  "versionCode": 23,
-  "versionName": "4.16",
+  "versionCode": 24,
+  "versionName": "4.17",
   "apkFileName": "hazri-tankhwah.apk.b64",
-  "sha256": "ed1784df4bfb66046e85681a9b8279a540486594c573e0cbf0edc8068397e3bc",
-  "notesUr": "رسید پڑھنا درست کر دیا: دینے والا، لینے والا، دونوں کے بینک یا بٹوے، رقم اور حوالہ نمبر اب اپنی اپنی جگہ آئیں گے۔ روپے سے روپے بھیجی رقم اب کھاتے سے بھیجی رقم بنے گی، پاکستان بھیجی رقم نہیں۔",
-  "notesEn": "Receipt reading fixed: sender, receiver, both banks/wallets, amount and reference now land in their own fields. A rupees-to-rupees transfer is now recorded as money sent from your account, not as money sent to Pakistan."
+  "sha256": "0ab1735e69533b0f85c937c1fe6c12ab5c56273f3e67da40fc065541d66869b1",
+  "notesUr": "تنخواہ، پیشگی اور کٹوتی اب روپوں میں بھی درج ہو سکتی ہے۔ شرح 73 پہلے سے آئے گی، چاہیں تو آج کی شرح بھی لا سکتے ہیں، اور کمپنی کے حساب میں ریال والی رقم گنی جائے گی۔ کھاتے والا سوال بھی درست کر دیا: رقم میرے کس کھاتے میں آئی۔",
+  "notesEn": "Salary, advance and deductions can now be entered in rupees too. The rate starts at 73, today's rate can be fetched, and the company balance counts the riyal equivalent. The account question now correctly asks into which of my accounts it came."
 }
