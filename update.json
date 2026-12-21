@@ -1,8 +1,8 @@
 {
-  "versionCode": 22,
-  "versionName": "4.15",
+  "versionCode": 23,
+  "versionName": "4.16",
   "apkFileName": "hazri-tankhwah.apk.b64",
-  "sha256": "83e685d6f272513df5daf3aa2f49eb5f704d3383b38707c8a577421a416bddcf",
-  "notesUr": "تنخواہ کے آخری دن والی تاریخ اب ہر مہینے کی اصل آخری تاریخ دکھائے گی: دسمبر 31، جنوری 31، فروری 28۔ اگلی تین تنخواہوں کی تاریخیں بھی نظر آئیں گی۔",
-  "notesEn": "Last-day payday now clearly shows each month's actual last day: 31 December, 31 January, 28 February, with the next three payday dates listed."
+  "sha256": "ed1784df4bfb66046e85681a9b8279a540486594c573e0cbf0edc8068397e3bc",
+  "notesUr": "رسید پڑھنا درست کر دیا: دینے والا، لینے والا، دونوں کے بینک یا بٹوے، رقم اور حوالہ نمبر اب اپنی اپنی جگہ آئیں گے۔ روپے سے روپے بھیجی رقم اب کھاتے سے بھیجی رقم بنے گی، پاکستان بھیجی رقم نہیں۔",
+  "notesEn": "Receipt reading fixed: sender, receiver, both banks/wallets, amount and reference now land in their own fields. A rupees-to-rupees transfer is now recorded as money sent from your account, not as money sent to Pakistan."
 }
