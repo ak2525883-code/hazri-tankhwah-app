@@ -1,8 +1,8 @@
 {
-  "versionCode": 20,
-  "versionName": "4.13",
+  "versionCode": 21,
+  "versionName": "4.14",
   "apkFileName": "hazri-tankhwah.apk.b64",
-  "sha256": "d8903666aeeea03d59d585ff59b333a2d9d8f4c56b288fb9d70dcd7c4784c28b",
-  "notesUr": "ایپ کھلنے کی خرابی درست کر دی گئی ہے۔ رسید پڑھنا بھی اسی میں ہے۔",
-  "notesEn": "Fixed the app not opening after the last update. Receipt scanning is included."
+  "sha256": "33f8a81ea6bb9a6f67bfe25240bdbc8b4dbde39d16a5007030742a5bda60826c",
+  "notesUr": "حاضری لگانے کے بعد روزانہ کی اطلاع دوبارہ نہیں آئے گی۔ شام کا خلاصہ بھی لگی ہوئی حاضری ہی دکھائے گا۔",
+  "notesEn": "The daily attendance notification will no longer come after the day is marked. The evening summary will also show the marked attendance."
 }
