@@ -1,8 +1,8 @@
 {
-  "versionCode": 21,
-  "versionName": "4.14",
+  "versionCode": 22,
+  "versionName": "4.15",
   "apkFileName": "hazri-tankhwah.apk.b64",
-  "sha256": "33f8a81ea6bb9a6f67bfe25240bdbc8b4dbde39d16a5007030742a5bda60826c",
-  "notesUr": "حاضری لگانے کے بعد روزانہ کی اطلاع دوبارہ نہیں آئے گی۔ شام کا خلاصہ بھی لگی ہوئی حاضری ہی دکھائے گا۔",
-  "notesEn": "The daily attendance notification will no longer come after the day is marked. The evening summary will also show the marked attendance."
+  "sha256": "83e685d6f272513df5daf3aa2f49eb5f704d3383b38707c8a577421a416bddcf",
+  "notesUr": "تنخواہ کے آخری دن والی تاریخ اب ہر مہینے کی اصل آخری تاریخ دکھائے گی: دسمبر 31، جنوری 31، فروری 28۔ اگلی تین تنخواہوں کی تاریخیں بھی نظر آئیں گی۔",
+  "notesEn": "Last-day payday now clearly shows each month's actual last day: 31 December, 31 January, 28 February, with the next three payday dates listed."
 }
