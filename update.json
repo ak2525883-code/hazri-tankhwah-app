@@ -1,8 +1,8 @@
 {
-  "versionCode": 24,
-  "versionName": "4.17",
+  "versionCode": 25,
+  "versionName": "4.18",
   "apkFileName": "hazri-tankhwah.apk.b64",
-  "sha256": "0ab1735e69533b0f85c937c1fe6c12ab5c56273f3e67da40fc065541d66869b1",
-  "notesUr": "تنخواہ، پیشگی اور کٹوتی اب روپوں میں بھی درج ہو سکتی ہے۔ شرح 73 پہلے سے آئے گی، چاہیں تو آج کی شرح بھی لا سکتے ہیں، اور کمپنی کے حساب میں ریال والی رقم گنی جائے گی۔ کھاتے والا سوال بھی درست کر دیا: رقم میرے کس کھاتے میں آئی۔",
-  "notesEn": "Salary, advance and deductions can now be entered in rupees too. The rate starts at 73, today's rate can be fetched, and the company balance counts the riyal equivalent. The account question now correctly asks into which of my accounts it came."
+  "sha256": "da5c0379c9f7ff8745853e4093f651db46957fe2a0dfa5450338b633a2caca43",
+  "notesUr": "حفاظتی بہتری: ایپ کا حساب فون کی خودکار نقل میں نہیں جائے گا، اور widget کی حاضری صرف آپ کے دبانے سے لگے گی۔",
+  "notesEn": "Security fix: app data no longer goes into phone auto-backup, and widget attendance can only be marked by your own tap."
 }
