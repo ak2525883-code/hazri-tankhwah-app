@@ -20,7 +20,12 @@ The app checks for updates from the files at the root of this repository's
   existing records are preserved.
 - `README.md` — this file.
 
-Current version: 4.18 (versionCode 25).
+Current version: 4.19 (versionCode 26).
+
+The optional small offline Urdu voice model uses the TinyASR engine
+(Apache License 2.0, github.com/dkaraush/tinyasr) with Silero VAD
+(MIT licence). The model file itself downloads only when the user
+taps download in Settings; it is not bundled in the APK.
 
 The internet is used by the app only when the user taps "Check for update"
 or "Download and install" in Settings, or turns on automatic checking
